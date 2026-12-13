@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-secondary-50 font-sans text-secondary-900 antialiased;
+  }
+
+  ::selection {
+    @apply bg-primary-200 text-primary-900;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-secondary-300;
+  }
+}
+
+@layer components {
+  .input-field {
+    @apply w-full rounded-xl border border-secondary-300 bg-white px-3.5 py-2.5 text-sm text-secondary-900 shadow-sm outline-none transition placeholder:text-secondary-400 focus:border-primary-400 focus:ring-4 focus:ring-primary-100;
+  }
+
+  .label-field {
+    @apply mb-1.5 block text-sm font-semibold text-secondary-700;
+  }
+
+  .help-text {
+    @apply mt-1.5 text-xs leading-5 text-secondary-500;
+  }
+
+  .table-head {
+    @apply px-4 py-3 text-left text-[11px] font-bold uppercase tracking-wider text-secondary-500;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-radial-fade {
+    background:
+      radial-gradient(circle at 15% 15%, rgba(34, 211, 238, 0.18), transparent 32%),
+      radial-gradient(circle at 82% 24%, rgba(59, 102, 246, 0.28), transparent 38%),
+      radial-gradient(circle at 50% 90%, rgba(6, 182, 212, 0.12), transparent 45%);
+  }
+}
